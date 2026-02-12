@@ -232,7 +232,7 @@ require("lazy").setup({
   },
 
   -- Error lens – show diagnostic messages inline at the end of the line
-  {
+--[[  {
 
 url = "git@github.com:chrisgrieser/nvim-error-lens.git",
  event = "BufReadPost",    -- load after entering a buffer
@@ -244,7 +244,7 @@ url = "git@github.com:chrisgrieser/nvim-error-lens.git",
       -- Turn off virtual text (error‑lens replaces it)
       vim.diagnostic.config({ virtual_text = false })
     end,
-  },
+  },]]--
 
   -- ====== AI ASSISTANT (DeepSeek / ChatGPT) ======
   -- Requires API key from https://platform.deepseek.com/
